@@ -58,8 +58,8 @@ import {
 	provideNotificationManager,
 	providePageContext,
 } from '@modrinth/ui'
-import { defineMessage, useVIntl } from '@vintl/vintl'
-import { IntlFormatted } from '@vintl/vintl/components'
+import { defineMessage, useVIntl } from '~/utils/i18n-vintl'
+import IntlFormatted from '~/components/ui/IntlFormatted.vue'
 
 import Logo404 from '~/assets/images/404.svg'
 

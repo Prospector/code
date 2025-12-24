@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { Checkbox } from '@modrinth/ui'
-import { defineMessage, useVIntl } from '@vintl/vintl'
+import { defineMessage, useVIntl } from '@/utils/i18n-vintl'
 import { computed } from 'vue'
 
 const { formatMessage } = useVIntl()

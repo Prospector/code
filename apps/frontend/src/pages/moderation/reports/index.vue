@@ -80,7 +80,7 @@ import { ListFilterIcon, SearchIcon, SortAscIcon, SortDescIcon, XIcon } from '@m
 import type { ExtendedReport } from '@modrinth/moderation'
 import { Button, Combobox, type ComboboxOption, Pagination } from '@modrinth/ui'
 import type { Report } from '@modrinth/utils'
-import { defineMessages, useVIntl } from '@vintl/vintl'
+import { defineMessages, useVIntl } from '~/utils/i18n-vintl'
 import Fuse from 'fuse.js'
 
 import ReportCard from '~/components/ui/moderation/ModerationReportCard.vue'

@@ -33,7 +33,7 @@
 <script setup lang="ts">
 import { AffiliateIcon, XCircleIcon } from '@modrinth/assets'
 import type { AffiliateLink } from '@modrinth/utils'
-import { defineMessages, useVIntl } from '@vintl/vintl'
+import { defineMessages, useVIntl } from '@modrinth/ui/src/utils/i18n'
 
 import { AutoBrandIcon, ButtonStyled, CopyCode } from '../index.ts'
 

@@ -395,8 +395,8 @@ import {
 	useSavable,
 } from '@modrinth/ui'
 import { isAdmin } from '@modrinth/utils'
-import { defineMessages, useVIntl } from '@vintl/vintl'
-import { IntlFormatted } from '@vintl/vintl/components'
+import { defineMessages, useVIntl } from '~/utils/i18n-vintl'
+import IntlFormatted from '~/components/ui/IntlFormatted.vue'
 import dayjs from 'dayjs'
 
 import AdPlaceholder from '~/components/ui/AdPlaceholder.vue'

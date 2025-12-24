@@ -2,7 +2,7 @@
 import type { Archon } from '@modrinth/api-client'
 import { SignalIcon, SpinnerIcon } from '@modrinth/assets'
 import { getPingLevel } from '@modrinth/utils'
-import { useVIntl } from '@vintl/vintl'
+import { useVIntl } from '@modrinth/ui/src/utils/i18n'
 import { computed } from 'vue'
 
 import { regionOverrides } from '../../utils/regions'

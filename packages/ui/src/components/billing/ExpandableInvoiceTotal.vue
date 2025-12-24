@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { SpinnerIcon } from '@modrinth/assets'
 import { formatPrice } from '@modrinth/utils'
-import { useVIntl } from '@vintl/vintl'
+import { useVIntl } from '@modrinth/ui/src/utils/i18n'
 import { computed } from 'vue'
 
 import Accordion from '../base/Accordion.vue'

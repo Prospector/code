@@ -58,7 +58,7 @@
 <script setup lang="ts">
 import { LoaderCircleIcon } from '@modrinth/assets'
 import { formatMoney } from '@modrinth/utils'
-import { defineMessages, useVIntl } from '@vintl/vintl'
+import { defineMessages, useVIntl } from '~/utils/i18n-vintl'
 import { computed } from 'vue'
 
 const props = withDefaults(

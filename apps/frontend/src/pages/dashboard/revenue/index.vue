@@ -261,7 +261,7 @@
 <script setup lang="ts">
 import { ArrowUpRightIcon, InProgressIcon, UnknownIcon } from '@modrinth/assets'
 import { formatMoney } from '@modrinth/utils'
-import { defineMessages, useVIntl } from '@vintl/vintl'
+import { defineMessages, useVIntl } from '~/utils/i18n-vintl'
 import dayjs from 'dayjs'
 import { Tooltip } from 'floating-vue'
 

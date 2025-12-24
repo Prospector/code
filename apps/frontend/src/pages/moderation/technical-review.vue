@@ -9,7 +9,7 @@ import {
 	Pagination,
 } from '@modrinth/ui'
 import { useInfiniteQuery, useQueryClient } from '@tanstack/vue-query'
-import { defineMessages, useVIntl } from '@vintl/vintl'
+import { defineMessages, useVIntl } from '~/utils/i18n-vintl'
 import Fuse from 'fuse.js'
 
 import MaliciousSummaryModal, {

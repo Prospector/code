@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { commonProjectTypeCategoryMessages } from '@modrinth/ui'
-import { useVIntl } from '@vintl/vintl'
+import { useVIntl } from '~/utils/i18n-vintl'
 
 import NavTabs from '~/components/ui/NavTabs.vue'
 const { formatMessage } = useVIntl()

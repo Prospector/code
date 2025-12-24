@@ -16,7 +16,7 @@ import {
 	injectNotificationManager,
 } from '@modrinth/ui'
 import type { Project, ProjectV3Partial } from '@modrinth/utils'
-import { useVIntl } from '@vintl/vintl'
+import { useVIntl } from '~/utils/i18n-vintl'
 import { useLocalStorage, useScroll } from '@vueuse/core'
 import { computed } from 'vue'
 

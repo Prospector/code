@@ -4,7 +4,7 @@
 
 <script setup lang="ts">
 import type { ProjectStatus } from '@modrinth/utils'
-import { defineMessage, type MessageDescriptor, useVIntl } from '@vintl/vintl'
+import { defineMessage, type MessageDescriptor, useVIntl } from '@modrinth/ui/src/utils/i18n'
 import { computed } from 'vue'
 
 import { PROJECT_STATUS_ICONS } from '../../utils'

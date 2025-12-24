@@ -9,7 +9,7 @@ import {
 	useRelativeTime,
 } from '@modrinth/ui'
 import type { ServerNotice as ServerNoticeType } from '@modrinth/utils'
-import { useVIntl } from '@vintl/vintl'
+import { useVIntl } from '~/utils/i18n-vintl'
 import dayjs from 'dayjs'
 
 const { formatMessage } = useVIntl()

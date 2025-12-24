@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { Combobox } from '@modrinth/ui'
-import { defineMessages, type MessageDescriptor, useVIntl } from '@vintl/vintl'
+import { defineMessages, type MessageDescriptor, useVIntl } from '@/utils/i18n-vintl'
 
 import type { ServerPackStatus } from '@/helpers/worlds.ts'
 

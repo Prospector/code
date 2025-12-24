@@ -276,7 +276,7 @@ import {
 } from '@modrinth/ui'
 import { NOTICE_LEVELS } from '@modrinth/ui/src/utils/notices.ts'
 import type { ServerNotice as ServerNoticeType } from '@modrinth/utils'
-import { useVIntl } from '@vintl/vintl'
+import { useVIntl } from '~/utils/i18n-vintl'
 import dayjs from 'dayjs'
 import { computed } from 'vue'
 

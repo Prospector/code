@@ -44,7 +44,7 @@
 import { MessageIcon } from '@modrinth/assets'
 import { Admonition, ButtonStyled } from '@modrinth/ui'
 import { capitalizeString } from '@modrinth/utils'
-import { defineMessages } from '@vintl/vintl'
+import { defineMessages } from '~/utils/i18n-vintl'
 import { computed, watch } from 'vue'
 
 const { formatMessage } = useVIntl()

@@ -7,7 +7,7 @@ import {
 	VenmoColorIcon,
 } from '@modrinth/assets'
 import { createContext, getCurrencyIcon, paymentMethodMessages, useDebugLogger } from '@modrinth/ui'
-import type { MessageDescriptor } from '@vintl/vintl'
+import type { MessageDescriptor } from '~/utils/i18n-vintl'
 import { type Component, computed, type ComputedRef, type Ref, ref } from 'vue'
 
 import { getRailConfig } from '@/utils/muralpay-rails'

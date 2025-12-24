@@ -88,7 +88,7 @@ import {
 	injectNotificationManager,
 	normalizeChildren,
 } from '@modrinth/ui'
-import { IntlFormatted } from '@vintl/vintl/components'
+import IntlFormatted from '~/components/ui/IntlFormatted.vue'
 
 import { useAuth } from '@/composables/auth.js'
 import { useScopes } from '@/composables/auth/scopes.ts'
